@@ -1,6 +1,6 @@
 {
   "name": "pq-readiness",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "A sourced model that scores a blockchain's resistance to a quantum attack from the signature and key exchange schemes it uses",
   "license": "Apache-2.0",
   "author": "Paul O'Neil, founder of Quantova",
