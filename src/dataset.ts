@@ -180,10 +180,9 @@ export const CHAINS: ChainProfile[] = [
     account: { schemes: ['ml-dsa-65'], mode: 'resistant' },
     consensusKind: 'signature',
     consensus: { schemes: ['ml-dsa-65'], mode: 'resistant' },
-    transport: { schemes: ['ml-kem-768'], mode: 'resistant' },
-    hash: { schemes: ['sha-256'] },
-    sources: ['https://github.com/Quantova', 'https://qlaboratory.io'],
+    hash: { schemes: ['sha3-256'] },
+    sources: ['https://github.com/Quantova/Q-Crypto', 'https://qlaboratory.io'],
     notes:
-      'Accounts and the QRC consensus sign with ML-DSA under FIPS 204, node transport uses ML-KEM under FIPS 203. No classical signature is accepted.',
+      'Accounts and the QRC consensus sign with ML-DSA-65 under FIPS 204, and the Q-Crypto stack provides ML-KEM-768 under FIPS 203. No classical signature is accepted.',
   },
 ]
