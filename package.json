@@ -1,0 +1,47 @@
+{
+  "name": "pq-readiness",
+  "version": "0.1.0",
+  "description": "A sourced model that scores a blockchain's resistance to a quantum attack from the signature and key exchange schemes it uses",
+  "license": "Apache-2.0",
+  "author": "Paul O'Neil, founder of Quantova",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "pq-readiness": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "src",
+    "METHODOLOGY.md"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "test": "node --test",
+    "cli": "node src/index.ts",
+    "bench": "node bench/bench.ts",
+    "build": "tsc -p tsconfig.json",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "post-quantum",
+    "quantum-readiness",
+    "cryptography",
+    "blockchain",
+    "ml-dsa",
+    "falcon",
+    "nist"
+  ],
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}
